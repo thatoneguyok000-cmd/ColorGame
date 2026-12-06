@@ -145,5 +145,3 @@ func color_thing_changer():
 		red_color_helper.position.y = 0
 		blue_color_helper.position.y = 0
 		green_color_helper.position.y = -100
-
-var tiki_tiki = 3
