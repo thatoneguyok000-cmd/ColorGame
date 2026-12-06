@@ -1,0 +1,1268 @@
+[gd_scene format=3 uid="uid://blnuee2pd07wr"]
+
+[ext_resource type="Script" uid="uid://cnjadpglq4f0d" path="res://meun/main menu/main_menu_code.gd" id="1_xjxl1"]
+[ext_resource type="Texture2D" uid="uid://cqtp3orw2lgn0" path="res://pic/button 2.png" id="2_xjxl1"]
+[ext_resource type="Texture2D" uid="uid://beyeg0geidu55" path="res://pic/button.png" id="3_645mh"]
+[ext_resource type="FontFile" uid="uid://bwynsh1mbs3ub" path="res://stuff/text_font/PressStart2P-Regular.ttf" id="4_xjxl1"]
+[ext_resource type="Texture2D" uid="uid://blugdpgsf60fe" path="res://pic/whtie.png" id="5_0ttoj"]
+[ext_resource type="Texture2D" uid="uid://q244ylrue0yv" path="res://meun/main menu/tut_pic/tut 1.png" id="5_p0ly3"]
+[ext_resource type="Texture2D" uid="uid://c5yyhb8t1txee" path="res://player/try 2.png" id="6_p0ly3"]
+[ext_resource type="Texture2D" uid="uid://dpwsxrjamy2px" path="res://meun/main menu/tut_pic/tut 2.png" id="6_yk62f"]
+[ext_resource type="Texture2D" uid="uid://ft0asr12je4y" path="res://meun/main menu/tut_pic/tut 3.png" id="7_7imjt"]
+[ext_resource type="Texture2D" uid="uid://chhqhynb1vj1x" path="res://meun/main menu/tut_pic/tut 4.png" id="8_ifok0"]
+[ext_resource type="Texture2D" uid="uid://pr5h0g52jcxe" path="res://meun/main menu/tut_pic/tut 5.png" id="9_lxs4s"]
+[ext_resource type="AudioStream" uid="uid://b2hsvqwjsfhgd" path="res://sound/ui/47313572-sci-fi-sfx-8-350836.mp3" id="12_l7y3q"]
+[ext_resource type="AudioStream" uid="uid://c7pe3kha7gqiq" path="res://sound/ui/freesound_community-paper-bin-toss-1-83125.mp3" id="13_er2qa"]
+[ext_resource type="AudioStream" uid="uid://tgtqoco72cpc" path="res://sound/ui/freesound_community-switch-93378.mp3" id="14_ro4fj"]
+[ext_resource type="AudioStream" uid="uid://c1miqke735el1" path="res://sound/ui/homemade_sfx-light-switch-flip-272436.mp3" id="15_86sdi"]
+[ext_resource type="AudioStream" uid="uid://n0dgefmhi2a1" path="res://sound/ui/litupsubway-ui-close-sfx-513359.mp3" id="16_kpa3b"]
+[ext_resource type="AudioStream" uid="uid://d320ggsg16oh1" path="res://sound/ui/litupsubway-ui-equip-sfx-513361.mp3" id="17_66465"]
+[ext_resource type="AudioStream" uid="uid://b4soq827dde3" path="res://sound/ui/litupsubway-ui-hover-sfx-513360.mp3" id="18_8fdko"]
+[ext_resource type="AudioStream" uid="uid://msq4ll3fvgp6" path="res://sound/ui/litupsubway-ui-open-sfx-513358.mp3" id="19_0f0l0"]
+[ext_resource type="AudioStream" uid="uid://3avesf8jhq3a" path="res://sound/ui/litupsubway-ui-trash-518621.mp3" id="20_x86oa"]
+[ext_resource type="AudioStream" uid="uid://djjn62cf6eept" path="res://sound/ui/oxidvideos-papernext-page-videogame-sfx-449926.mp3" id="21_6p388"]
+[ext_resource type="AudioStream" uid="uid://c5w027ey3ddd5" path="res://sound/ui/universfield-attention-chime-123107.mp3" id="22_xsagn"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_fu7sn"]
+
+[sub_resource type="Gradient" id="Gradient_cxgt8"]
+offsets = PackedFloat32Array(0.46, 0.9533333)
+colors = PackedColorArray(0.023529412, 0.039215688, 0.16078432, 1, 0.023529412, 0.039215688, 0.14901961, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_m1dnj"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jix8l"]
+noise = SubResource("FastNoiseLite_m1dnj")
+color_ramp = SubResource("Gradient_cxgt8")
+
+[sub_resource type="Gradient" id="Gradient_gvk67"]
+offsets = PackedFloat32Array(0, 0.74)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_hmp44"]
+noise_type = 2
+seed = 1885
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_glbon"]
+noise = SubResource("FastNoiseLite_hmp44")
+color_ramp = SubResource("Gradient_gvk67")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u5051"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v2sba"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ai24q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qby1g"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_04soa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u6vjd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_swr0i"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2urq5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ix6bv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2kjvi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kvjq3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7vrkn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fu7sn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jix8l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_glbon"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nlkkf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qe12f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8qtwp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dy7ct"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0o4t1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0k4wn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j5v2v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_06t4h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iotk1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w44g7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cm266"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g8g3n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8u0te"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oiatc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mg3m2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ojb7r"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e5qqf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7bbuq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_saq78"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8uw0o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ql5ya"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ka3nr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_48knj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m2y5l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_imjy1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h1gbt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_km3bq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7r7u4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gqv7n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hkf1x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e64eg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wh67g"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v2pes"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cy76q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w3tfb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dfeea"]
+
+[sub_resource type="Animation" id="Animation_i3pqv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("suff/player color:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("suff/player color:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(15.75, 16)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("suff/player color:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_onrkg"]
+resource_name = "color change"
+length = 0.2745
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("suff/player color:position")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.061599515, 0.094932854, 0.16159952, 0.19493285),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 2), Vector2(0, -9), Vector2(0, -8), Vector2(0, 1), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("suff/player color:scale")
+tracks/1/interp = 0
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.16159952, 0.2, 0.5666667, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(15.75, 16), Vector2(31.750002, 3.1600008), Vector2(3.1500015, 29.8), Vector2(14.590002, 20.600002), Vector2(15.75, 16), Vector2(7.5500026, 20.08), Vector2(23.515434, 9.92)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("suff/player color:rotation")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_sweqy"]
+resource_name = "color change_2"
+length = 0.2745
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("suff/player color:position")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.22721146),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-1, 52.999996), Vector2(1, -70.000015), Vector2(1, -65.00001), Vector2(1, -68), Vector2(0, -21), Vector2(-2, -18), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("suff/player color:scale")
+tracks/1/interp = 0
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.16159952, 0.2, 0.5666667, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(15.75, 16), Vector2(31.750002, 3.1600008), Vector2(3.1500015, 29.8), Vector2(14.590002, 20.600002), Vector2(15.75, 16), Vector2(7.5500026, 20.08), Vector2(23.515434, 9.92)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("suff/player color:rotation")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_hqtel"]
+resource_name = "jump"
+length = 0.3985
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("suff/player color:position")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.1, 0.16666667, 0.23333335, 0.26666668, 0.33333337),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -11), Vector2(0, -15), Vector2(0, -18), Vector2(0, -16), Vector2(0, -7), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("suff/player color:scale")
+tracks/1/interp = 0
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.16666667, 0.23333333, 0.33333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(15.75, 16), Vector2(14.750001, 17.640001), Vector2(15.580113, 17.669), Vector2(15.940112, 16.669), Vector2(15.75, 16)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hqtel"]
+_data = {
+&"RESET": SubResource("Animation_i3pqv"),
+&"color change": SubResource("Animation_onrkg"),
+&"color change_2": SubResource("Animation_sweqy"),
+&"jump": SubResource("Animation_hqtel")
+}
+
+[node name="Node2D" type="Node2D" unique_id=1655672824]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=571414029]
+position = Vector2(957.99994, -453)
+scale = Vector2(12243.999, 7606)
+mesh = SubResource("BoxMesh_fu7sn")
+texture = SubResource("NoiseTexture2D_jix8l")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1601480457]
+color = Color(0, 0, 0, 1)
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=283081515]
+position = Vector2(445, -32)
+texture = SubResource("NoiseTexture2D_glbon")
+texture_scale = 17.5
+
+[node name="Control2" type="Control" parent="." unique_id=2031274560]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -544.0
+offset_top = -223.0
+offset_right = -504.0
+offset_bottom = -183.0
+script = ExtResource("1_xjxl1")
+
+[node name="button" type="Control" parent="Control2" unique_id=307454213]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.5999997, 1.6109308)
+
+[node name="Button2" type="Sprite2D" parent="Control2/button" unique_id=91257981]
+position = Vector2(43.125015, 86.90629)
+scale = Vector2(0.16582033, 0.15933575)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/button/Button2" unique_id=1753794653]
+offset_left = -154.53476
+offset_top = -112.98171
+offset_right = 144.46524
+offset_bottom = 11.018288
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 90
+text = "setting"
+
+[node name="start Button" type="Button" parent="Control2/button" unique_id=1328134786]
+layout_mode = 0
+offset_left = 18.750006
+offset_top = 20.485054
+offset_right = 108.75001
+offset_bottom = 59.485054
+scale = Vector2(0.5199801, 1)
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_disabled_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxEmpty_u5051")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_v2sba")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ai24q")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_qby1g")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_04soa")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_u6vjd")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_swr0i")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_2urq5")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ix6bv")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_2kjvi")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_kvjq3")
+text = "start"
+
+[node name="PanelContainer" type="PanelContainer" parent="Control2/button" unique_id=1479189861]
+layout_mode = 0
+offset_top = 71.00001
+offset_right = 90.0
+offset_bottom = 71.00001
+
+[node name="Button5" type="Sprite2D" parent="Control2/button" unique_id=1075108866]
+position = Vector2(47.500015, 46.556934)
+scale = Vector2(0.16582033, 0.15933575)
+texture = ExtResource("3_645mh")
+offset = Vector2(29.005, 38.3)
+
+[node name="Label" type="Label" parent="Control2/button/Button5" unique_id=9352113]
+offset_left = -116.84335
+offset_top = -116.87754
+offset_right = 182.15665
+offset_bottom = 7.1224594
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 90
+text = "start"
+
+[node name="setting Button2" type="Button" parent="Control2/button" unique_id=1275379481]
+layout_mode = 0
+offset_left = -0.6250002
+offset_top = 70.14578
+offset_right = 89.375
+offset_bottom = 93.14578
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_disabled_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_colors/icon_normal_color = Color(0, 0, 0, 0)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7vrkn")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_fu7sn")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_jix8l")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_glbon")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_nlkkf")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_qe12f")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_8qtwp")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_dy7ct")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0o4t1")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_0k4wn")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_j5v2v")
+text = "setting"
+
+[node name="PanelContainer2" type="PanelContainer" parent="Control2/button" unique_id=1974700166]
+layout_mode = 0
+offset_top = 102.00001
+offset_right = 90.0
+offset_bottom = 102.00001
+
+[node name="Button3" type="Sprite2D" parent="Control2/button" unique_id=317068643]
+position = Vector2(44.375015, 119.18576)
+scale = Vector2(0.16582033, 0.15933575)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/button/Button3" unique_id=1180133048]
+offset_left = -139.45819
+offset_top = -105.18981
+offset_right = 159.54181
+offset_bottom = 18.810188
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 90
+text = "levels"
+
+[node name="level choser Button3" type="Button" parent="Control2/button" unique_id=1984916761]
+layout_mode = 0
+offset_left = -3.750001
+offset_top = 101.18374
+offset_right = 86.25
+offset_bottom = 124.18374
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+toggle_mode = true
+text = "level chose"
+
+[node name="PanelContainer3" type="PanelContainer" parent="Control2/button" unique_id=603516961]
+layout_mode = 0
+offset_top = 133.00002
+offset_right = 90.0
+offset_bottom = 133.00002
+
+[node name="Button4" type="Sprite2D" parent="Control2/button" unique_id=1632274649]
+position = Vector2(43.125015, 152.086)
+scale = Vector2(0.16582033, 0.15933575)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/button/Button4" unique_id=1765216408]
+offset_left = -195.99529
+offset_top = -81.81435
+offset_right = 305.0047
+offset_bottom = 42.185654
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "touch grass"
+
+[node name="quit Button4" type="Button" parent="Control2/button" unique_id=174557643]
+layout_mode = 0
+offset_left = 20.625004
+offset_top = 130.98018
+offset_right = 110.625
+offset_bottom = 153.98018
+scale = Vector2(0.5499984, 1)
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_disabled_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_mg3m2")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_ojb7r")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_e5qqf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_7bbuq")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_saq78")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8uw0o")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_ql5ya")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_ka3nr")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_48knj")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_m2y5l")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_imjy1")
+text = "quit"
+
+[node name="PanelContainer4" type="PanelContainer" parent="Control2/button" unique_id=143547715]
+layout_mode = 0
+offset_top = 164.00002
+offset_right = 90.0
+offset_bottom = 164.00002
+
+[node name="Button6" type="Sprite2D" parent="Control2/button" unique_id=1536058286]
+position = Vector2(41.875015, 176.2956)
+scale = Vector2(0.16582033, 0.15933575)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/button/Button6" unique_id=112340538]
+offset_left = -195.99529
+offset_top = -81.81435
+offset_right = 305.0047
+offset_bottom = 42.185654
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "how to play"
+
+[node name="how to Button5" type="Button" parent="Control2/button" unique_id=1045198394]
+layout_mode = 0
+offset_left = 3.125001
+offset_top = 163.25966
+offset_right = 93.125
+offset_bottom = 186.25966
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.94509804, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_disabled_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_h1gbt")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_km3bq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_7r7u4")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_gqv7n")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hkf1x")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_e64eg")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_wh67g")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_v2pes")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_cy76q")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_w3tfb")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_dfeea")
+text = "how to play"
+
+[node name="level_thing" type="Control" parent="Control2" unique_id=851337579]
+anchors_preset = 0
+offset_left = -7.0
+offset_top = 204.0
+offset_right = 33.0
+offset_bottom = 244.0
+
+[node name="level_finder_1" type="Control" parent="Control2/level_thing" unique_id=2121051744]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="level_part_1" type="Control" parent="Control2/level_thing/level_finder_1" unique_id=32976884]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="level choser level1" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=583133426]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 55.0
+offset_right = 257.0
+offset_bottom = 95.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level1" unique_id=2145012940]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level1/Button7" unique_id=317127554]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 1"
+
+[node name="level choser level2" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=955386465]
+layout_mode = 0
+offset_left = 305.0
+offset_top = 58.0
+offset_right = 390.0
+offset_bottom = 98.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level2" unique_id=1182418240]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level2/Button7" unique_id=1559846262]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 2"
+
+[node name="level choser level3" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=470562378]
+layout_mode = 0
+offset_left = 436.0
+offset_top = 58.0
+offset_right = 521.0
+offset_bottom = 98.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level3" unique_id=1778505221]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level3/Button7" unique_id=68143411]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 3"
+
+[node name="level choser level4" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=782662113]
+layout_mode = 0
+offset_left = 569.0
+offset_top = 59.0
+offset_right = 654.0
+offset_bottom = 99.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level4" unique_id=888551485]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level4/Button7" unique_id=1745238504]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 4"
+
+[node name="level choser level5" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=1224114317]
+layout_mode = 0
+offset_left = 702.0
+offset_top = 61.0
+offset_right = 787.0
+offset_bottom = 101.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level5" unique_id=1195587738]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level5/Button7" unique_id=2124983947]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 5"
+
+[node name="level choser level6" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=442836082]
+layout_mode = 0
+offset_left = 840.0
+offset_top = 65.0
+offset_right = 925.0
+offset_bottom = 105.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level6" unique_id=1512170321]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level6/Button7" unique_id=1396530226]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 6"
+
+[node name="level choser level7" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=943986143]
+layout_mode = 0
+offset_left = 978.0
+offset_top = 65.0
+offset_right = 1063.0
+offset_bottom = 105.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level7" unique_id=1506783204]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level7/Button7" unique_id=1862415748]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 7"
+
+[node name="level choser level8" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=80490722]
+layout_mode = 0
+offset_left = 1115.0
+offset_top = 67.0
+offset_right = 1200.0
+offset_bottom = 107.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level8" unique_id=2107894425]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level8/Button7" unique_id=260886303]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 8"
+
+[node name="level choser level9" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=39100604]
+layout_mode = 0
+offset_left = 1250.0
+offset_top = 70.0
+offset_right = 1335.0
+offset_bottom = 110.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level9" unique_id=808778467]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level9/Button7" unique_id=1474167387]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 9"
+
+[node name="level choser level10" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=1042048636]
+layout_mode = 0
+offset_left = 1386.0
+offset_top = 68.0
+offset_right = 1471.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level10" unique_id=1401223305]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser level10/Button7" unique_id=1415607312]
+offset_left = -135.68903
+offset_top = -93.50206
+offset_right = 365.31097
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "level 10"
+
+[node name="level choser leve deep sea" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=520377107]
+layout_mode = 0
+offset_left = 1521.0
+offset_top = 70.0
+offset_right = 1606.0
+offset_bottom = 110.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser leve deep sea" unique_id=10529145]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser leve deep sea/Button7" unique_id=898872971]
+offset_left = -154.53473
+offset_top = -93.50206
+offset_right = 346.46527
+offset_bottom = 30.49794
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "deep sea"
+
+[node name="level choser leve deep water" type="Button" parent="Control2/level_thing/level_finder_1/level_part_1" unique_id=925047331]
+layout_mode = 0
+offset_left = 1516.0
+offset_top = 144.0
+offset_right = 1601.0
+offset_bottom = 184.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_06t4h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_iotk1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w44g7")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_g8g3n")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_8u0te")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oiatc")
+text = "level chose"
+
+[node name="Button7" type="Sprite2D" parent="Control2/level_thing/level_finder_1/level_part_1/level choser leve deep water" unique_id=448454737]
+position = Vector2(41, 30)
+scale = Vector2(0.26531246, 0.25667885)
+texture = ExtResource("2_xjxl1")
+
+[node name="Label" type="Label" parent="Control2/level_thing/level_finder_1/level_part_1/level choser leve deep water/Button7" unique_id=1991481076]
+offset_left = -184.68785
+offset_top = -85.71022
+offset_right = 316.31213
+offset_bottom = 38.28978
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 69
+text = "deep water"
+
+[node name="logo" type="Control" parent="Control2" unique_id=1863355118]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label2" type="Label" parent="Control2/logo" unique_id=1907180725]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4
+anchor_top = -1.7
+anchor_right = 13.900001
+offset_top = 4.0
+offset_bottom = -10.0
+scale = Vector2(1, 1.4424777)
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_xjxl1")
+theme_override_font_sizes/font_size = 54
+text = "color rush"
+
+[node name="Label3" type="Label" parent="Control2/logo" unique_id=470423989]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4
+anchor_top = -1.7
+anchor_right = 13.900001
+offset_top = -2.0
+offset_bottom = -16.0
+scale = Vector2(1, 1.4424777)
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xjxl1")
+theme_override_font_sizes/font_size = 54
+text = "color rush"
+
+[node name="Label" type="Label" parent="Control2/logo" unique_id=1222878675]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4
+anchor_top = -1.7
+anchor_right = 13.900001
+offset_bottom = -14.0
+scale = Vector2(1, 1.4424777)
+theme_override_fonts/font = ExtResource("4_xjxl1")
+theme_override_font_sizes/font_size = 54
+text = "color rush"
+
+[node name="Label5" type="Label" parent="Control2/logo" unique_id=64914206]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4
+anchor_top = -1.7
+anchor_right = 13.900001
+offset_left = -10.0
+offset_top = 381.0
+offset_right = -10.0
+offset_bottom = 372.0
+scale = Vector2(1, 1.4424777)
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_xjxl1")
+theme_override_font_sizes/font_size = 28
+text = "press (\"e\")
+ to try"
+
+[node name="Label6" type="Label" parent="Control2/logo" unique_id=548984326]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4
+anchor_top = -1.7
+anchor_right = 13.900001
+offset_left = -10.0
+offset_top = 378.0
+offset_right = -10.0
+offset_bottom = 369.0
+scale = Vector2(1, 1.4424777)
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xjxl1")
+theme_override_font_sizes/font_size = 28
+text = "press (\"e\")
+ to try"
+
+[node name="Label4" type="Label" parent="Control2/logo" unique_id=227485853]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4
+anchor_top = -1.7
+anchor_right = 13.900001
+offset_left = -10.0
+offset_top = 379.0
+offset_right = -10.0
+offset_bottom = 370.0
+scale = Vector2(1, 1.4424777)
+theme_override_fonts/font = ExtResource("4_xjxl1")
+theme_override_font_sizes/font_size = 28
+text = "press (\"e\")
+ to try"
+
+[node name="tut" type="Node2D" parent="Control2" unique_id=1711117588]
+visible = false
+
+[node name="tut 1" type="Sprite2D" parent="Control2/tut" unique_id=220084680]
+position = Vector2(777, 254)
+scale = Vector2(0.5462963, 0.5462963)
+texture = ExtResource("5_p0ly3")
+
+[node name="tut 2" type="Sprite2D" parent="Control2/tut" unique_id=272157245]
+position = Vector2(777, 254)
+scale = Vector2(0.5462963, 0.5462963)
+texture = ExtResource("6_yk62f")
+
+[node name="tut 3" type="Sprite2D" parent="Control2/tut" unique_id=1970658822]
+position = Vector2(777, 254)
+scale = Vector2(0.5462963, 0.5462963)
+texture = ExtResource("7_7imjt")
+
+[node name="tut 4" type="Sprite2D" parent="Control2/tut" unique_id=299332263]
+position = Vector2(777, 254)
+scale = Vector2(0.5462963, 0.5462963)
+texture = ExtResource("8_ifok0")
+
+[node name="tut 5" type="Sprite2D" parent="Control2/tut" unique_id=1067039249]
+position = Vector2(777, 254)
+scale = Vector2(0.5462963, 0.5462963)
+texture = ExtResource("9_lxs4s")
+
+[node name="Label" type="Label" parent="Control2/tut" unique_id=726499832]
+offset_left = 601.0
+offset_top = -71.0
+offset_right = 925.0
+offset_bottom = -14.0
+scale = Vector2(1, 1.36)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xjxl1")
+theme_override_font_sizes/font_size = 27
+text = "press space 
+to go next"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=281567773]
+position = Vector2(238, 64)
+limit_enabled = false
+
+[node name="suff" type="Node2D" parent="." unique_id=1413419443]
+position = Vector2(-329, -122)
+
+[node name="Sprite2D" type="Sprite2D" parent="suff" unique_id=1512943419]
+modulate = Color(1, 1, 1, 0.41568628)
+position = Vector2(21, 36)
+texture = ExtResource("5_0ttoj")
+
+[node name="player color" type="Sprite2D" parent="suff" unique_id=530875590]
+scale = Vector2(15.75, 16)
+texture = ExtResource("6_p0ly3")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="suff" unique_id=951242453]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_hqtel")
+
+[node name="sound" type="Node2D" parent="." unique_id=793212414]
+
+[node name="sci-fi_sfx" type="AudioStreamPlayer" parent="sound" unique_id=2016035125]
+stream = ExtResource("12_l7y3q")
+
+[node name="paper_bin_sfx" type="AudioStreamPlayer" parent="sound" unique_id=708018771]
+stream = ExtResource("13_er2qa")
+
+[node name="click_1_sfx" type="AudioStreamPlayer" parent="sound" unique_id=2026768500]
+stream = ExtResource("14_ro4fj")
+
+[node name="light_switch_sfx" type="AudioStreamPlayer" parent="sound" unique_id=2013475328]
+stream = ExtResource("15_86sdi")
+volume_db = -17.174
+
+[node name="ui_close_sfx" type="AudioStreamPlayer" parent="sound" unique_id=942143291]
+stream = ExtResource("16_kpa3b")
+
+[node name="ui_equip_sfx" type="AudioStreamPlayer" parent="sound" unique_id=284438959]
+stream = ExtResource("17_66465")
+
+[node name="ui_hover_sfx" type="AudioStreamPlayer" parent="sound" unique_id=1765530891]
+stream = ExtResource("18_8fdko")
+
+[node name="ui_open_sfx" type="AudioStreamPlayer" parent="sound" unique_id=719049507]
+stream = ExtResource("19_0f0l0")
+
+[node name="ui_trash_paper_sfx" type="AudioStreamPlayer" parent="sound" unique_id=385675251]
+stream = ExtResource("20_x86oa")
+volume_db = -0.954
+
+[node name="paper_next_sfx" type="AudioStreamPlayer" parent="sound" unique_id=1129663998]
+stream = ExtResource("21_6p388")
+volume_db = 1.908
+
+[node name="attention_sfx" type="AudioStreamPlayer" parent="sound" unique_id=392408502]
+stream = ExtResource("22_xsagn")
+
+[connection signal="pressed" from="Control2/button/start Button" to="Control2" method="_on_start_button_pressed"]
+[connection signal="toggled" from="Control2/button/setting Button2" to="Control2" method="_on_setting_button_2_toggled"]
+[connection signal="pressed" from="Control2/button/level choser Button3" to="Control2" method="_on_level_choser_button_3_pressed"]
+[connection signal="toggled" from="Control2/button/level choser Button3" to="Control2" method="_on_level_choser_button_3_toggled"]
+[connection signal="pressed" from="Control2/button/quit Button4" to="Control2" method="_on_quit_button_4_pressed"]
+[connection signal="button_down" from="Control2/button/how to Button5" to="Control2" method="_on_how_to_button_5_button_down"]
+[connection signal="pressed" from="Control2/button/how to Button5" to="Control2" method="_on_how_to_button_5_pressed"]
+[connection signal="toggled" from="Control2/button/how to Button5" to="Control2" method="_on_how_to_button_5_toggled"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level1" to="Control2" method="_on_level_choser_level_1_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level2" to="Control2" method="_on_level_choser_level_2_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level3" to="Control2" method="_on_level_choser_level_3_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level4" to="Control2" method="_on_level_choser_level_4_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level5" to="Control2" method="_on_level_choser_level_5_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level6" to="Control2" method="_on_level_choser_level_6_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level7" to="Control2" method="_on_level_choser_level_7_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level8" to="Control2" method="_on_level_choser_level_8_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level9" to="Control2" method="_on_level_choser_level_9_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser level10" to="Control2" method="_on_level_choser_level_10_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser leve deep sea" to="Control2" method="_on_level_choser_leve_deep_sea_pressed"]
+[connection signal="pressed" from="Control2/level_thing/level_finder_1/level_part_1/level choser leve deep water" to="Control2" method="_on_level_choser_leve_deep_water_pressed"]

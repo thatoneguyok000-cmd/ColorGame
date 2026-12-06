@@ -1,0 +1,336 @@
+[gd_scene format=3 uid="uid://cmj8iee1qilia"]
+
+[ext_resource type="PackedScene" uid="uid://chilkt70neoou" path="res://player/player.tscn" id="1_a6ulu"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_37kl0"]
+
+[sub_resource type="Gradient" id="Gradient_37kl0"]
+offsets = PackedFloat32Array(0, 0.64666665)
+colors = PackedColorArray(0.02745098, 0.0627451, 0.11372549, 1, 0.02745098, 0.0627451, 0.11372549, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_8uh7m"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ppyta"]
+noise = SubResource("FastNoiseLite_8uh7m")
+color_ramp = SubResource("Gradient_37kl0")
+
+[sub_resource type="Gradient" id="Gradient_6uqi0"]
+offsets = PackedFloat32Array(0, 0.74)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ppyta"]
+noise_type = 2
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_6uqi0"]
+noise = SubResource("FastNoiseLite_ppyta")
+color_ramp = SubResource("Gradient_6uqi0")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a6ulu"]
+size = Vector2(64, 62)
+
+[sub_resource type="BoxMesh" id="BoxMesh_x0rdp"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_a6ulu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x0rdp"]
+size = Vector2(124, 124)
+
+[node name="Node2D" type="Node2D" unique_id=1456926887]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1428873782]
+color = Color(0, 0, 0, 1)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=809325200]
+position = Vector2(362, 143)
+scale = Vector2(11014, 10066)
+mesh = SubResource("BoxMesh_37kl0")
+texture = SubResource("NoiseTexture2D_ppyta")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=466700746]
+position = Vector2(445, -32)
+shadow_enabled = true
+texture = SubResource("NoiseTexture2D_6uqi0")
+texture_scale = 17.5
+
+[node name="Node2D" parent="." unique_id=1163947822 instance=ExtResource("1_a6ulu")]
+position = Vector2(-1778, 135)
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=685683740]
+position = Vector2(643.99994, 301)
+scale = Vector2(150.50676, 1)
+collision_layer = 7
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=1289529730]
+shape = SubResource("RectangleShape2D_a6ulu")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D5" unique_id=574842085]
+scale = Vector2(64, 63.999996)
+mesh = SubResource("BoxMesh_x0rdp")
+
+[node name="StaticBody2D16" type="StaticBody2D" parent="." unique_id=439597286]
+position = Vector2(3426, -836)
+scale = Vector2(-12.56063, 6.9815884)
+collision_layer = 7
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D16" unique_id=1904252929]
+shape = SubResource("RectangleShape2D_a6ulu")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D16" unique_id=691876885]
+scale = Vector2(64, 63.999996)
+mesh = SubResource("BoxMesh_x0rdp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1551524355]
+position = Vector2(-1156, 104)
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D" unique_id=576642881]
+modulate = Color(1, 0, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1448120519]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=833867541]
+position = Vector2(-461, -46)
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D3" unique_id=1778549482]
+modulate = Color(1, 0, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1042066619]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D10" type="StaticBody2D" parent="." unique_id=853946797]
+position = Vector2(908, -508)
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D10" unique_id=242698433]
+modulate = Color(1, 0, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D10" unique_id=1764523517]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D11" type="StaticBody2D" parent="." unique_id=779640431]
+position = Vector2(1517, -572)
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D11" unique_id=1592932262]
+modulate = Color(1, 0, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D11" unique_id=2146251916]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D14" type="StaticBody2D" parent="." unique_id=191246352]
+position = Vector2(2276, -638)
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D14" unique_id=1174721045]
+modulate = Color(1, 0, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D14" unique_id=1834142468]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D18" type="StaticBody2D" parent="." unique_id=540464421]
+position = Vector2(3525.0002, -1549.0001)
+scale = Vector2(-0.18257277, 4.3862104)
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D18" unique_id=647751787]
+modulate = Color(1, 0, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D18" unique_id=272439770]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1542692899]
+position = Vector2(-1457, 206)
+collision_layer = 2
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D2" unique_id=1077556036]
+modulate = Color(0, 0, 1, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1306898716]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=597085780]
+position = Vector2(333, -388)
+collision_layer = 2
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D4" unique_id=388393515]
+modulate = Color(0, 0, 1, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=1852476387]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D9" type="StaticBody2D" parent="." unique_id=1659956881]
+position = Vector2(611, -432)
+collision_layer = 2
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D9" unique_id=777314255]
+modulate = Color(0, 0, 1, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D9" unique_id=1584796577]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D12" type="StaticBody2D" parent="." unique_id=794411719]
+position = Vector2(1239, -578)
+collision_layer = 2
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D12" unique_id=2034700452]
+modulate = Color(0, 0, 1, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D12" unique_id=1466158398]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D15" type="StaticBody2D" parent="." unique_id=2126939126]
+position = Vector2(2692, -801)
+collision_layer = 2
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D15" unique_id=867051762]
+modulate = Color(0, 0, 1, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D15" unique_id=271379278]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D17" type="StaticBody2D" parent="." unique_id=374762475]
+position = Vector2(3649, -1153)
+collision_layer = 2
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D17" unique_id=1166885481]
+modulate = Color(0, 0, 1, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D17" unique_id=1891469288]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D21" type="StaticBody2D" parent="." unique_id=410221633]
+position = Vector2(3685, -1991)
+collision_layer = 2
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D21" unique_id=1576862823]
+modulate = Color(0, 0, 1, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D21" unique_id=2088614316]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D6" type="StaticBody2D" parent="." unique_id=761602488]
+position = Vector2(-737, 54)
+collision_layer = 4
+collision_mask = 4
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D6" unique_id=872205031]
+modulate = Color(0, 1, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D6" unique_id=120921102]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D7" type="StaticBody2D" parent="." unique_id=831566304]
+position = Vector2(-198, -161)
+collision_layer = 4
+collision_mask = 4
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D7" unique_id=615025270]
+modulate = Color(0, 1, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D7" unique_id=845121220]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D8" type="StaticBody2D" parent="." unique_id=129347831]
+position = Vector2(87, -322)
+collision_layer = 4
+collision_mask = 4
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D8" unique_id=216565361]
+modulate = Color(0, 1, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D8" unique_id=1817265545]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D13" type="StaticBody2D" parent="." unique_id=758854320]
+position = Vector2(1843, -727)
+collision_layer = 4
+collision_mask = 4
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D13" unique_id=1481047000]
+modulate = Color(0, 1, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D13" unique_id=1106814484]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D19" type="StaticBody2D" parent="." unique_id=430619270]
+position = Vector2(3381, -1394)
+collision_layer = 4
+collision_mask = 4
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D19" unique_id=370507336]
+modulate = Color(0, 1, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D19" unique_id=1164489167]
+shape = SubResource("RectangleShape2D_x0rdp")
+
+[node name="StaticBody2D20" type="StaticBody2D" parent="." unique_id=353135976]
+position = Vector2(3671, -1570)
+collision_layer = 4
+collision_mask = 4
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D20" unique_id=43549089]
+modulate = Color(0, 1, 0, 1)
+scale = Vector2(122, 122)
+mesh = SubResource("BoxMesh_a6ulu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D20" unique_id=828216087]
+shape = SubResource("RectangleShape2D_x0rdp")
